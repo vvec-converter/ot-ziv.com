@@ -650,5 +650,9 @@
   {
     "slug": "game",
     "name": "game"
+  },
+  {
+    "slug": "symbolics-com",
+    "name": "symbolics-com"
   }
 ]
